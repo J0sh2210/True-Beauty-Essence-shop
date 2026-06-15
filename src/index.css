@@ -1,0 +1,24 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Estilos base personalizados para tu tienda de cosméticos */
+body {
+  font-family: 'Jost', sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* Opcional: Barra de desplazamiento estética en tonos rosa pastel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fdf2f8; /* pink-50 */
+}
+::-webkit-scrollbar-thumb {
+  background: #fbcfe8; /* pink-200 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f472b6; /* pink-400 */
+}
